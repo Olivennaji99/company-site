@@ -1,0 +1,179 @@
+*{
+    margin: 0;
+    padding: 0px;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+body{
+    line-height: 1.6;
+    color: #333;
+}
+.navbar{
+    display: flex;
+    background: white;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 100px;
+    border-bottom: 2px solid #eee;
+    position: sticky;
+    top: 0;
+}
+.navbar div{
+    font-size: 25px;
+    font-weight: bold;
+}
+.navbar ul{
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+.navbar ul li a{
+    font-size: 20px;
+    text-decoration: none;
+    font-weight: 500;
+    color: #333 ;
+}
+ .navbar ul li a:hover{ 
+    text-decoration: underline;
+}
+.first-section{
+    height: 80vh;
+    background: url(./pictures/slideshow3.png) no-repeat center/cover;
+    display: flex;
+    align-items: center;
+    padding-left: 100px;
+    color: white;
+}
+
+.template h1{
+    font-size: 42px;
+    font-weight: 800;  
+    margin-bottom: 22px;
+}
+.template p{
+    font-weight: 500;
+    letter-spacing: 4px;
+    word-spacing: 6px;
+    font-size: 20px;
+    margin-bottom: 35px;
+}
+.template button{
+    padding: 10px 20px;
+    font-size: 18px;
+    background: blue;
+    border-radius: 5px;
+    color: white;
+    font-weight: bolder;
+}
+.template button:hover{
+    background: rgba(7, 7, 103, 0.82);
+}
+.second-section{ 
+    text-align: center;
+    padding: 40px 20px;
+    background: #f9f9f9;
+}
+
+.second-section h2{
+    margin-bottom: 40px;
+    font-size: 35px;
+}
+.choose{
+    padding: 0;
+    display: flex;
+      gap: 30px;
+       justify-content: center;
+}
+.bx{
+    color: blue;
+    font-size: 2rem;
+}
+
+.fir{
+    font-size: 25px;
+    margin-bottom: 10px;
+}
+ .box p{
+    font-size: 20px;
+}
+.box button{
+    color: white;
+    background: blue;
+    padding: 10px 20px;
+    border-radius: 5px;
+}
+.box button:hover{
+    background: rgb(14, 14, 138);
+}
+.third-section{
+    text-align: center;
+    padding: 60px;
+    background: #f9f9f9;
+}
+.third-section h2{
+    font-size: 32px;
+    margin-bottom: 30px;
+}
+.work-details{
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+}
+.work{
+    width: 300px;
+}
+.work img{
+    width: 100%;
+    height: 200px;
+}
+.work h3{
+    font-size: 25px;
+    margin: 10px;
+}
+.work p{
+    font-size: 18px;
+    margin: 0 15px 20px;
+}
+.work button{
+    padding: 10px 20px;
+    background: blue;
+    border-radius: 5px;
+    color: white;
+}
+.work button:hover{
+    background: rgb(19, 19, 101);
+}
+.foot{
+    padding: 60px 50px;
+    background: url(./pictures/man-reading.jpg);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+.footer-image img{
+    border-radius: 10px;
+    height: 300px;
+}
+.footer-content h4{
+    font-size: 32px;
+    font-weight: 800;
+    color: white;
+
+}
+.footer-content p{
+    color: white;
+    font-size: 18px;
+    letter-spacing: 3px;
+    font-weight: 500;
+}
+.footer-content button{
+    padding: 10px 20px;
+    border-radius: 5px;
+    color: white;
+    background: blue;
+    margin-top: 15px;
+}
+.footer-content button:hover{
+    background: rgb(12, 12, 128);
+}
